@@ -1,0 +1,120 @@
+.vecna-section{
+  min-height:100vh;
+  background:
+  radial-gradient(circle at center,
+  rgba(120,0,0,0.15),
+  transparent 60%),
+  #050505;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:100px;
+
+  padding:120px 100px;
+
+  position:relative;
+  overflow:hidden;
+}
+
+/* floating red fog */
+.vecna-section::before{
+  content:"";
+
+  position:absolute;
+  width:700px;
+  height:700px;
+
+  background:red;
+
+  filter:blur(250px);
+
+  opacity:0.08;
+
+  left:-150px;
+  top:-150px;
+
+  animation:fogMove 12s ease-in-out infinite;
+}
+
+@keyframes fogMove{
+  0%,100%{
+    transform:translate(0,0);
+  }
+
+  50%{
+    transform:translate(100px,50px);
+  }
+}
+
+.vecna-image{
+  overflow:hidden;
+  border-radius:25px;
+}
+
+.vecna-image img{
+  width:550px;
+  border-radius:25px;
+
+  transition:0.8s;
+
+  box-shadow:
+  0 0 25px rgba(255,0,0,.35);
+}
+
+.vecna-image img:hover{
+  transform:scale(1.08);
+
+  box-shadow:
+  0 0 40px red,
+  0 0 100px darkred;
+}
+
+.vecna-content{
+  width:550px;
+}
+
+.vecna-content h2{
+  color:red;
+
+  font-size:95px;
+
+  letter-spacing:6px;
+
+  text-shadow:
+  0 0 10px red,
+  0 0 40px red;
+}
+
+.vecna-content p{
+  color:#d9d9d9;
+
+  font-size:24px;
+
+  line-height:1.9;
+
+  margin-top:25px;
+}
+
+.vecna-line{
+  width:150px;
+  height:4px;
+
+  background:red;
+
+  margin:35px 0;
+
+  box-shadow:
+  0 0 10px red;
+}
+
+.vecna-content h3{
+  color:#ff5555;
+
+  font-style:italic;
+
+  font-size:32px;
+
+  text-shadow:
+  0 0 10px rgba(255,0,0,.4);
+}

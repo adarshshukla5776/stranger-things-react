@@ -1,0 +1,109 @@
+.upside-down{
+  min-height:85vh;
+  position:relative;
+
+  background-image:url('/images/upsideDown.jpg');
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+
+  animation: zoomBg 20s linear infinite alternate;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+
+  overflow:hidden;
+}
+
+
+.content{
+  position:relative;
+  z-index:2;
+  max-width:900px;
+  padding:20px;
+  transform:translateY(-40px);
+}
+
+.content h1{
+  color:red;
+  font-size:70px;
+
+  text-shadow:
+  0 0 10px red,
+  0 0 25px red,
+  0 0 40px darkred;
+}
+
+.content p{
+  color:rgb(255, 0, 0);
+  font-size:22px;
+  margin-top:20px;
+  line-height:1.8;
+}
+@media(max-width:768px){
+
+.content h1{
+  font-size:38px;
+  line-height:1.1;
+}
+
+.content p{
+  font-size:16px;
+}
+
+.scroll-indicator{
+  font-size:16px;
+}
+
+}
+
+
+@keyframes zoomBg{
+  from{
+    background-size:100%;
+  }
+
+  to{
+    background-size:115%;
+  }
+}
+.scroll-indicator{
+  margin-top:40px;
+  color:#ff4444;
+  font-size:22px;
+  animation:bounce 2s infinite;
+   text-shadow:
+  0 0 10px red,
+  0 0 20px red;
+}
+
+@keyframes bounce{
+  0%,100%{
+    transform:translateY(0);
+  }
+
+  50%{
+    transform:translateY(12px);
+  }
+}
+@media(max-width:768px){
+
+.content h1{
+  font-size:38px;
+  line-height:1.1;
+}
+
+.content p{
+  font-size:16px;
+}
+
+.scroll-indicator{
+  font-size:16px;
+}
+
+.upside-down{
+  min-height:70vh;
+}
+}
